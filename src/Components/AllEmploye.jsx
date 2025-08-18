@@ -36,7 +36,10 @@ const AllEmploye = () => {
                     "Content-Type": "application/json",
                 },
             });
-            navigate("/all-employe")
+            const data = await res.json();
+            console.log(data);
+            fetchAllEmploye()
+
         } catch (error) {
             console.error(error);
             toast.error("Error deleting employee!");

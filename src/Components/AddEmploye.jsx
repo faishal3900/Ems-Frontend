@@ -53,8 +53,6 @@ const AddEmploye = () => {
         navigate("/")
     }
 
-    console.log(name);
-
     return (
         <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-indigo-200 via-red-200 to-yellow-200 p-4">
             <div className="w-full max-w-2xl bg-white/30 backdrop-blur-lg shadow-xl rounded-xl p-8">

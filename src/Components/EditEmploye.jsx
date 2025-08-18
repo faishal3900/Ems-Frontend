@@ -105,8 +105,7 @@ const EditEmploye = () => {
                                 required
                                 className="w-full rounded-md px-4 py-2 bg-white/60 backdrop-blur-sm border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
                             />
-                            {console.log(formData)
-                            }
+
                         </div>
                     ))}
 
