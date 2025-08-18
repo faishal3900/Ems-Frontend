@@ -11,7 +11,7 @@ const AllEmploye = () => {
 
     const fetchAllEmploye = async () => {
         try {
-            const res = await fetch("https://ems-backend-4xoh.onrender.com/delete-employe/all-employe", {
+            const res = await fetch("https://ems-backend-fcpj.onrender.com/all-employe", {
                 method: "GET",
                 headers: {
                     "Content-Type": "application/json",
