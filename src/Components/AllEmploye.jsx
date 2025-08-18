@@ -30,7 +30,7 @@ const AllEmploye = () => {
         if (!confirmDelete) return;
 
         try {
-            const res = await fetch(`http://localhost:3000/delete-employe/${employeId}`, {
+            const res = await fetch(`https://ems-backend-4xoh.onrender.com/delete-employe/${employeId}`, {
                 method: "DELETE",
                 headers: {
                     "Content-Type": "application/json",

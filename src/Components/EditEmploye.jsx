@@ -17,7 +17,7 @@ const EditEmploye = () => {
 
     const fetchAllEmploye = async () => {
         try {
-            const res = await fetch("http://localhost:3000/all-employe");
+            const res = await fetch("https://ems-backend-4xoh.onrender.com/all-employe");
             const data = await res.json();
             const emp = data.employes.find((e) => e._id === id);
 
@@ -54,7 +54,7 @@ const EditEmploye = () => {
             return;
         }
         try {
-            const res = await fetch(`http://localhost:3000/edit-employe/${id}`, {
+            const res = await fetch(`https://ems-backend-4xoh.onrender.com/edit-employe/${id}`, {
                 method: "PUT",
                 headers: {
                     "Content-Type": "application/json",

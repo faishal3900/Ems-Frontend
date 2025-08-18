@@ -21,7 +21,7 @@ const AddEmploye = () => {
     const fetchAddEmploye = async (e) => {
         e.preventDefault();
         try {
-            const res = await fetch("http://localhost:3000/add-employe", {
+            const res = await fetch("https://ems-backend-4xoh.onrender.com//add-employe", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json",
