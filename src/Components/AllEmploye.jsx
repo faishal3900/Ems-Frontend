@@ -36,6 +36,7 @@ const AllEmploye = () => {
                     "Content-Type": "application/json",
                 },
             });
+            navigate("/all-employe")
         } catch (error) {
             console.error(error);
             toast.error("Error deleting employee!");
